@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  html[data-text-size='normal'] {
+    font-size: 16px;
+  }
+
+  html[data-text-size='large'] {
+    font-size: 19px;
+  }
+
+  html[data-text-size='xlarge'] {
+    font-size: 22px;
+  }
+
+  body {
+    @apply bg-white text-ink-900 font-sans antialiased leading-relaxed;
+    @apply dark:bg-ink-950 dark:text-ink-50;
+    margin: 0;
+    min-height: 100dvh;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight;
+  }
+
+  /* Comfortable vertical spacing for Tamil and Devanagari scripts */
+  html[lang='ta'] body,
+  html[lang='hi'] body {
+    line-height: 1.65;
+  }
+
+  /* Crisp accessible keyboard focus ring */
+  :focus-visible {
+    outline: 2.5px solid #141412;
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible {
+    outline-color: #f7f7f5;
+  }
+}
+
+.tap-target {
+  min-height: 48px;
+  min-width: 48px;
+}

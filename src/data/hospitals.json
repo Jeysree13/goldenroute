@@ -1,0 +1,138 @@
+[
+  {
+    "id": "hosp-kaveripattinam-phc",
+    "name": "Kaveripattinam Primary Health Centre",
+    "town": "Kaveripattinam",
+    "lat": 12.4215,
+    "lng": 78.2045,
+    "open24x7": true,
+    "capabilities": {
+      "traumaSurgery": false,
+      "neurosurgery": false,
+      "bloodBank": false,
+      "ct": false,
+      "icu": false
+    },
+    "verified": true,
+    "phone": "04343-252100"
+  },
+  {
+    "id": "hosp-sri-lakshmi-clinic",
+    "name": "Sri Lakshmi Highway Clinic",
+    "town": "Kaveripattinam",
+    "lat": 12.4110,
+    "lng": 78.1985,
+    "open24x7": false,
+    "capabilities": {
+      "traumaSurgery": false,
+      "neurosurgery": false,
+      "bloodBank": false,
+      "ct": false,
+      "icu": false
+    },
+    "verified": false,
+    "phone": "04343-254880"
+  },
+  {
+    "id": "hosp-krishnagiri-chc",
+    "name": "Krishnagiri Community Hospital",
+    "town": "Krishnagiri",
+    "lat": 12.5180,
+    "lng": 78.2140,
+    "open24x7": true,
+    "capabilities": {
+      "traumaSurgery": false,
+      "neurosurgery": false,
+      "bloodBank": true,
+      "ct": false,
+      "icu": false
+    },
+    "verified": true,
+    "phone": "04343-235400"
+  },
+  {
+    "id": "hosp-dharmapuri-trauma",
+    "name": "Dharmapuri District Trauma Centre",
+    "town": "Dharmapuri",
+    "lat": 12.3180,
+    "lng": 78.1650,
+    "open24x7": true,
+    "capabilities": {
+      "traumaSurgery": true,
+      "neurosurgery": false,
+      "bloodBank": true,
+      "ct": true,
+      "icu": true
+    },
+    "verified": true,
+    "phone": "04342-260108"
+  },
+  {
+    "id": "hosp-karimangalam-sdh",
+    "name": "Karimangalam Sub-District Hospital",
+    "town": "Karimangalam",
+    "lat": 12.3010,
+    "lng": 78.2110,
+    "open24x7": true,
+    "capabilities": {
+      "traumaSurgery": false,
+      "neurosurgery": false,
+      "bloodBank": false,
+      "ct": true,
+      "icu": false
+    },
+    "verified": false,
+    "phone": "04342-271222"
+  },
+  {
+    "id": "hosp-krishnagiri-gmc",
+    "name": "Krishnagiri Govt. Medical College",
+    "town": "Krishnagiri",
+    "lat": 12.5620,
+    "lng": 78.2410,
+    "open24x7": true,
+    "capabilities": {
+      "traumaSurgery": true,
+      "neurosurgery": true,
+      "bloodBank": true,
+      "ct": true,
+      "icu": true
+    },
+    "verified": true,
+    "phone": "04343-294500"
+  },
+  {
+    "id": "hosp-thoppur-wing",
+    "name": "Thoppur Highway Emergency Wing",
+    "town": "Thoppur",
+    "lat": 12.1650,
+    "lng": 78.0800,
+    "open24x7": true,
+    "capabilities": {
+      "traumaSurgery": true,
+      "neurosurgery": false,
+      "bloodBank": true,
+      "ct": true,
+      "icu": true
+    },
+    "verified": true,
+    "phone": "04342-248108"
+  },
+  {
+    "id": "hosp-salem-super",
+    "name": "Salem Govt. Super Speciality Hospital",
+    "town": "Salem",
+    "lat": 11.7950,
+    "lng": 78.1320,
+    "open24x7": true,
+    "capabilities": {
+      "traumaSurgery": true,
+      "neurosurgery": true,
+      "bloodBank": true,
+      "ct": true,
+      "icu": true
+    },
+    "verified": true,
+    "phone": "0427-2311000"
+  }
+]

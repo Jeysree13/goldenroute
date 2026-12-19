@@ -1,0 +1,29 @@
+[
+  {
+    "id": "usr-resp-1",
+    "name": "Ravi Kumar",
+    "mobile": "9000000112",
+    "language": "en",
+    "role": "responder",
+    "organizationName": "108/112 Ambulance Unit TN-24-A09",
+    "verified": true
+  },
+  {
+    "id": "usr-hosp-1",
+    "name": "Dr. Meena Devi",
+    "mobile": "9000000200",
+    "language": "ta",
+    "role": "hospital",
+    "organizationName": "Dharmapuri District Trauma Centre",
+    "verified": true
+  },
+  {
+    "id": "usr-byst-1",
+    "name": "Arun Prasad",
+    "mobile": "9000000100",
+    "language": "en",
+    "role": "bystander",
+    "verified": true,
+    "emergencyContact": "9876543210"
+  }
+]

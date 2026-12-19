@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="GoldenRoute icon">
+  <rect width="512" height="512" rx="84" fill="#0F2338" />
+  <path d="M138 374 L224 138 L288 138 L374 374" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="square" stroke-linejoin="miter" />
+  <line x1="256" y1="180" x2="256" y2="374" stroke="#FFFFFF" stroke-width="16" stroke-dasharray="32 26" />
+  <rect x="342" y="92" width="84" height="26" fill="#FFFFFF" />
+  <rect x="371" y="63" width="26" height="84" fill="#FFFFFF" />
+</svg>

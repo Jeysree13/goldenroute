@@ -1,0 +1,82 @@
+[
+  {
+    "id": "rep-1042",
+    "createdAt": "2026-12-19T16:48:00.000Z",
+    "language": "ta",
+    "location": {
+      "lat": 12.4260,
+      "lng": 78.2150,
+      "landmark": "Near NH-44 Milestone 142, Kaveripattinam bypass"
+    },
+    "victimCount": 2,
+    "conscious": "no",
+    "heavyBleeding": "yes",
+    "breathing": "yes",
+    "injuryCues": ["unconscious", "heavy_bleeding", "multiple_victims"],
+    "reporter": {
+      "mobile": "9876500112"
+    },
+    "recommendedHospitalId": "hosp-krishnagiri-gmc",
+    "status": "sent",
+    "sentVia": "app"
+  },
+  {
+    "id": "rep-1041",
+    "createdAt": "2026-12-19T16:22:00.000Z",
+    "language": "en",
+    "location": {
+      "lat": 12.3420,
+      "lng": 78.1820,
+      "landmark": "Karimangalam bus stop, east service road"
+    },
+    "victimCount": 1,
+    "conscious": "yes",
+    "heavyBleeding": "yes",
+    "breathing": "yes",
+    "injuryCues": ["heavy_bleeding"],
+    "reporter": {},
+    "recommendedHospitalId": "hosp-dharmapuri-trauma",
+    "status": "accepted",
+    "sentVia": "app"
+  },
+  {
+    "id": "rep-1040",
+    "createdAt": "2026-12-19T15:55:00.000Z",
+    "language": "hi",
+    "location": {
+      "lat": 12.3910,
+      "lng": 78.2020,
+      "landmark": "Near HP petrol bunk, Kaveripattinam south"
+    },
+    "victimCount": 1,
+    "conscious": "yes",
+    "heavyBleeding": "no",
+    "breathing": "yes",
+    "injuryCues": [],
+    "reporter": {},
+    "recommendedHospitalId": "hosp-kaveripattinam-phc",
+    "status": "hospital_ready",
+    "sentVia": "sms"
+  },
+  {
+    "id": "rep-1039",
+    "createdAt": "2026-12-19T15:10:00.000Z",
+    "language": "ta",
+    "location": {
+      "lat": 12.4620,
+      "lng": 78.2100,
+      "landmark": "Near Palacode turn-off flyover"
+    },
+    "victimCount": 3,
+    "conscious": "unknown",
+    "heavyBleeding": "yes",
+    "breathing": "no",
+    "injuryCues": ["not_breathing", "heavy_bleeding", "multiple_victims"],
+    "reporter": {
+      "mobile": "9443011223"
+    },
+    "recommendedHospitalId": "hosp-dharmapuri-trauma",
+    "status": "en_route",
+    "sentVia": "app"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "safety",
+    "icon": "shield"
+  },
+  {
+    "id": "call112",
+    "icon": "phone"
+  },
+  {
+    "id": "bleeding",
+    "icon": "droplet",
+    "onlyWhen": "heavyBleeding"
+  },
+  {
+    "id": "breathing",
+    "icon": "wind",
+    "onlyWhen": "notBreathing"
+  },
+  {
+    "id": "unconscious",
+    "icon": "user",
+    "onlyWhen": "unconscious"
+  },
+  {
+    "id": "stay",
+    "icon": "clock"
+  }
+]
