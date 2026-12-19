@@ -149,7 +149,7 @@ goldenroute/
 ### Install & Run
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Jeysree13/goldenroute.git
 cd goldenroute
 npm install
 npm run dev

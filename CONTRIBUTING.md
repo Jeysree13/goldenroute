@@ -5,7 +5,7 @@ Thank you for helping improve GoldenRoute. This guide keeps contributions safe, 
 ## Local Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Jeysree13/goldenroute.git
 cd goldenroute
 npm install
 npm run dev
