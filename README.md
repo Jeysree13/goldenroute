@@ -12,6 +12,14 @@ Ambulance / 112 responders and hospital staff view and update the same shared `R
 
 ---
 
+## Demo Video (30 seconds)
+
+Watch the narrated walkthrough of the Bystander, hospital routing, Responder, and Hospital Staff flows:
+
+- **[Watch `goldenroute-demo.mp4`](docs/goldenroute-demo.mp4)** *(1280 × 720, 29.7s, narrated)*
+
+---
+
 ## Screenshots
 
 ### Bystander Mobile Flow (`390 × 844`)
